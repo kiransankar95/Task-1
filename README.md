@@ -64,7 +64,9 @@ Analyzed Security Risks:-
 
 
 Wireshark SYN Packet Filter
+
 Filter used:
+
 tcp.flags.syn == 1 && tcp.flags.ack == 0
 
 Conclusion:
