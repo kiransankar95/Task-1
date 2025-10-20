@@ -19,9 +19,9 @@ Key Findings:
 
 Device 192.168.29.1 had several open ports, including:
 
-PORT           STATE       SERVICE
+PORT____           STATE_____       SERVICE____
 
-80/tcp         open          http
+80/tcp        open          http
 
 443/tcp        open          https
 
