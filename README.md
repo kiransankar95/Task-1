@@ -6,23 +6,32 @@ Nmap Zenmap GUI
 Wireshark – For capturing and analyzing network traffic
 
 IP Range Scanned:
-Local IP Address: 192.168.37.136
-Subnet Range: 192.168.37.0/24
+Local IP Address: 192.168.29.1
+
 
 Command Used:
-ifconfig 192.168.37.136
-nmap -sS 192.168.37.0/24 
+
+nmap -sS 192.168.29.1 
 
 Key Findings:
+
 2 devices responded within the scanned subnet.
+
 Device 192.168.29.1 had several open ports, including:
-PORT     STATE  SERVICE
-80/tcp   open   http
-443/tcp  open   https
-1900/tcp open   upnp
-7443/tcp open   oracleas-https
-8080/tcp open   http-proxy
-8443/tcp open   https-alt
+
+PORT      STATE   SERVICE
+
+80/tcp    open    http
+
+443/tcp   open    https
+
+1900/tcp  open    upnp
+
+7443/tcp  open    oracleas-https
+
+8080/tcp  open    http-proxy
+
+8443/tcp  open    https-alt
 
 Other hosts had mostly filtered or closed ports with no significant exposure.
 
@@ -34,7 +43,7 @@ Analyzed Security Risks:-
 
 443/tcp	(lighttpd w/ SSL):
 - Encrypted, but security depends on TLS config.
-- May be vulnerable to TLS downgrade attacks or misconfigurations.	- Use strong ciphers, TLS 1.2/1.3 only.
+- May be vulnerable to TLS downgrade attacks or misconfigurations.
 
 1900/tcp (upnp):		
 - UPnP is insecure by design when exposed.
@@ -48,13 +57,9 @@ Analyzed Security Risks:-
 
 8080/tcp (http): 	
 - May expose web management interface or proxy service.
-- Custom app could be vulnerable to known or 0-day attacks.
-- Potential for proxy abuse or RCE.	- Identify app origin/version.
-- Restrict access to known IPs.
-- Review code/config if custom-built.
+
 
 8443/tcp	(ssl):
-- Common for admin panels, APIs, or Tomcat/JBoss.
 - Could expose login endpoints or sensitive data.
 
 
