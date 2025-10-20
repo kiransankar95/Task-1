@@ -19,19 +19,19 @@ Key Findings:
 
 Device 192.168.29.1 had several open ports, including:
 
-PORT____           STATE_____       SERVICE____
+PORT____           STATE_____       SERVICE
 
-80/tcp        open          http
+80/tcp__        open__          http
 
-443/tcp        open          https
+443/tcp__        open__          https
 
-1900/tcp       open          upnp
+1900/tcp__       open__          upnp
 
-7443/tcp       open          oracleas-https
+7443/tcp__       open__          oracleas-https
 
-8080/tcp       open          http-proxy
+8080/tcp__       open__          http-proxy
 
-8443/tcp       open          https-alt
+8443/tcp__       open__          https-alt
 
 Other hosts had mostly filtered or closed ports with no significant exposure.
 
